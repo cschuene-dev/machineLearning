@@ -1,0 +1,7 @@
+fasttext.model
+*.npy
+*.pt
+*.pkl
+fasttext.model.wv.vectors_ngrams.npy
+fasttext.model.wv.vectors.npy
+fasttext.model.wv.vectors_vocab.npy
